@@ -1,8 +1,8 @@
 # Fortune Divinewill
 
-**Full-stack developer (Go, Python, TypeScript). Final-year Computer Engineering student at the University of Uyo, Nigeria.**
+**Full-stack developer (Go, Python, TypeScript). Computer Engineering graduate (2026) of the University of Uyo, Nigeria.**
 
-I build web and mobile products from the database up, with an interest in security and applied machine learning. I'm looking for software engineering roles and internships, remote or in Nigeria.
+I build web and mobile products from the database up, with an interest in security and applied machine learning. I'm looking for software engineering roles, remote or in Nigeria.
 
 📫 [royaldivinewill24@gmail.com](mailto:royaldivinewill24@gmail.com) · [LinkedIn](https://linkedin.com/in/fortune-divinewill) · [X](https://x.com/nodexxplorer)
 
